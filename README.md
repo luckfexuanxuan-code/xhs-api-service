@@ -13,16 +13,6 @@
   <a href="https://t.me/luckfezx"><img src="https://img.shields.io/badge/Telegram_@luckfezx-24292f?style=for-the-badge" alt="Telegram @luckfezx"></a>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="140"><a href="#xhs-app"><b>小红书 App</b></a><br><sub>8 类接口</sub></td>
-    <td align="center" width="140"><a href="#xhs-web"><b>小红书 Web</b></a><br><sub>8 类接口</sub></td>
-    <td align="center" width="140"><a href="#rnote-app"><b>rNote App</b></a><br><sub>6 类接口</sub></td>
-    <td align="center" width="140"><a href="#douyin-app"><b>抖音 App</b></a><br><sub>6 类接口</sub></td>
-    <td align="center" width="140"><a href="#pgy"><b>小红书蒲公英</b></a><br><sub>9 类接口</sub></td>
-  </tr>
-</table>
-
 <p align="center">
   <a href="#services">接口服务</a> ·
   <a href="#examples">调用示例</a> ·
@@ -32,12 +22,6 @@
 <a id="services"></a>
 
 ## 接口服务
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a id="xhs-app"></a>
 
 ### 小红书 App
 
@@ -52,11 +36,6 @@
 | **用户作品列表** | 获取用户公开笔记列表 |
 | **话题标签笔记** | 获取指定话题下的笔记列表 |
 
-</td>
-<td width="50%" valign="top">
-
-<a id="xhs-web"></a>
-
 ### 小红书 Web
 
 | 接口能力 | 说明 |
@@ -70,13 +49,6 @@
 | **商品详情** | 获取商品公开信息 |
 | **xsec_token 更新** | 更新后续请求需要的令牌 |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a id="rnote-app"></a>
-
 ### rNote App
 
 | 接口能力 | 说明 |
@@ -87,11 +59,6 @@
 | **评论 / 二级评论** | 获取笔记评论数据 |
 | **商品搜索 / 详情 / 评论** | 获取公开电商数据 |
 | **话题详情 / 话题笔记** | 获取话题及其笔记列表 |
-
-</td>
-<td width="50%" valign="top">
-
-<a id="douyin-app"></a>
 
 ### 抖音 App
 
@@ -104,26 +71,19 @@
 | **用户作品列表** | 获取用户公开视频列表 |
 | **综合搜索** | 搜索公开视频与相关内容 |
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-<a id="pgy"></a>
-
 ### 小红书蒲公英
 
-| 接口能力 | 说明 | 接口能力 | 说明 |
-| :-- | :-- | :-- | :-- |
-| **作者信息** | 获取作者基础信息 | **达人列表** | 查询符合条件的达人 |
-| **作者数据表现** | 获取作者数据指标 | **核心指标 / 数据概览** | 获取账号核心数据 |
-| **作者成长表现** | 获取作者成长趋势 | **粉丝增长 / 粉丝标签** | 获取粉丝相关统计 |
-| **作者笔记列表** | 获取作者公开笔记 | **笔记详情** | 获取蒲公英笔记数据 |
-| **作者推广成本** | 获取推广成本参考数据 | | |
-
-</td>
-</tr>
-</table>
+| 接口能力 | 说明 |
+| :-- | :-- |
+| **作者信息** | 获取作者基础信息 |
+| **作者数据表现** | 获取作者数据指标 |
+| **作者成长表现** | 获取作者成长趋势 |
+| **作者笔记列表** | 获取作者公开笔记 |
+| **作者推广成本** | 获取推广成本参考数据 |
+| **达人列表** | 查询符合条件的达人 |
+| **核心指标 / 数据概览** | 获取账号核心数据 |
+| **粉丝增长 / 粉丝标签** | 获取粉丝相关统计 |
+| **笔记详情** | 获取蒲公英笔记数据 |
 
 > [!TIP]
 > 完整参数、请求方式和返回示例请查看 [API 文档](https://api.galaxysapi.com/doc/?utm_source=github&utm_medium=readme&utm_campaign=xhs-api-service)。
